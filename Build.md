@@ -5,6 +5,6 @@ After cloning the project it can be built with the following command within the 
 
 `./mvnw clean install`
 
-This is an Xtext project and the tests which are evaluating the correctness of the language grammar need an additional maven goal to be executed. Use this command if you want to execute the tests as well:
+**Note:** This is an Xtext project and the tests which are evaluating the correctness of the language grammar need an additional maven goal besides _test_ to be executed. Use this command if you want to execute the tests:
 
-`./mvnw clean integration-test install`
+`./mvnw clean integration-test`
