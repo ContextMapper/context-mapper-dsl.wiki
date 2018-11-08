@@ -1,4 +1,4 @@
-# Building the project
+## Building the project
 The project uses the [Maven Wrapper](https://github.com/takari/maven-wrapper). 
 
 After cloning the project it can be built with the following command within the root directory of the project:
