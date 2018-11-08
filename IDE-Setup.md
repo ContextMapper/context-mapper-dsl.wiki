@@ -8,7 +8,7 @@ Before importing the project you need to install the **Tycho Configurator** m2e 
 2. Open the maven preferences page: _Window -> Preferences -> Maven_
 3. Under _Discovery_ press the button _Open Catalog_ and search for _Tycho_. You should find the _Tycho Configurator_:
 
-![Tycho Configurator Installation](./images/tycho-configurator_installation.png)
+<img src="./images/tycho-configurator_installation.png" width="450px">
 
 4. Select the Configurator and press _Finish_.
 5. An eclipse installation wizard will appear. Go through the wizard to finish the installation and restart eclipse.
