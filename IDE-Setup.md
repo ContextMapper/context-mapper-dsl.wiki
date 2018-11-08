@@ -17,9 +17,11 @@ Before importing the project you need to install the **Tycho Configurator** m2e 
 
 ## Importing the project
 After having installed the Tycho Configurator you can import the project with as an existing maven project:
+
 ![Import as existing Maven project](./images/maven_import_existing_projects.png)
 
 Choose the directory in which you cloned the project as root directory and select all projects:
+
 ![Choose root directory and select all projects](./images/import_context_mapper_project.png)
 
 ## Build in Eclipse
