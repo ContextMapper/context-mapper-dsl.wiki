@@ -2,3 +2,4 @@
 * [[Development]]
   * [[Build]]
   * [[IDE Setup]]
+  * [[Releasing]]
