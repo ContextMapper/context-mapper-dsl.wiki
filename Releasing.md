@@ -24,6 +24,6 @@ The release process should now be performed automatically on Travis by the follo
 ### Checks
 After the Travis jobs have finished, check if it was successful:
 * Check that the Travis jobs were all successful.
-* Check if the release on Github was created: [https://github.com/stefan-ka/context-mapping-dsl/releases](https://github.com/stefan-ka/context-mapping-dsl/releases)
+* Check if the release on Github was created: [https://github.com/ContextMapper/context-mapper-dsl/releases](https://github.com/ContextMapper/context-mapper-dsl/releases)
 * Check if the Eclipse P2 Update Site was successfully updated: [https://dl.bintray.com/contextmapper/context-mapping-dsl/updates/](https://dl.bintray.com/contextmapper/context-mapping-dsl/updates/)
 * Install the Plugin via update site to be sure it works.
