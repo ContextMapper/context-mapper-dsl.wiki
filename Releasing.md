@@ -2,7 +2,11 @@
 The following instructions describe how the ContextMapper DSL Eclipse Plugin is released.
 
 ### Preparation
-If the current SNAPSHOT version is not the version you want to release, you have to bump the version first. (_TODO: Provide further instructions and maybe a script. At the moment the version has to be bumped manually in all the pom.xml and MANIFEST.MF files_)
+If the current SNAPSHOT version is not the version you want to release, you have to bump the version first. The version can be bumped with the following two commands:
+* `./mvnw versions:set -DnewVersion=1.0.0-SNAPSHOT` (if you want to bump to 1.0.0 for example)
+* `./mvnw org.eclipse.tycho:tycho-versions-plugin:1.2.0:update-eclipse-metadata`
+
+The first command changes the pom.xml files and the second one the eclipse plugins feature.xml and all MANIFEST.MF files. Commit and push these files if the build runs successfully with the changes before you start the release (do not commit the version backup files).
 
 ### Triggering the release
 Note that the release is (and must) always be executed on Travis. Do not execute the release locally. However, the release is still triggered with a local script.
