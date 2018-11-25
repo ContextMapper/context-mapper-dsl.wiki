@@ -22,5 +22,5 @@ decomposition.
 * ServiceCutter Input Generator
 * PlantUML Generator
 
-**Future Work:**
+**Potential Future Work:**
 * New service decomposition approach based on architectural refactorings & model transformations
