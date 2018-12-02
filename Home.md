@@ -1,3 +1,4 @@
+![Context Mapper](https://raw.githubusercontent.com/wiki/ContextMapper/context-mapper-dsl/logo/cm-logo-github.png)
 # Welcome to the ContextMapper DSL wiki!
 ## About this project
 Microservices have gained a huge attention in the industry and in the academic field over the last years.
