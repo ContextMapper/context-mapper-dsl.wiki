@@ -13,7 +13,7 @@ Note that the release is (and must) always be executed on Travis. Do not execute
 
 Prerequisites:
 * gem install travis
-* travis login
+* travis login --com
 
 Once you are locally logged in (Travis), you can trigger the release with the following steps:
 
