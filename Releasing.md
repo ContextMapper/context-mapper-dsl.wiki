@@ -12,8 +12,8 @@ The first command changes the pom.xml files and the second one the eclipse plugi
 Note that the release is (and must) always be executed on Travis. Do not execute the release locally. However, the release is still triggered with a local script.
 
 Prerequisites:
-* gem install travis
-* travis login --com
+* `gem install travis`
+* `travis login --com`
 
 Once you are locally logged in (Travis), you can trigger the release with the following steps:
 
