@@ -17,7 +17,7 @@ Prerequisites:
 
 Once you are locally logged in (Travis), you can trigger the release with the following steps:
 
-* `cd ./travis` (this is important, always execute the script within the folder, not by ~`./.travis/releaseTrigger.sh`~)
+* `cd .travis` (this is important, always execute the script within the folder, not by ~`./.travis/releaseTrigger.sh`~)
 * `./releaseTrigger.sh`
 
 The release process should now be performed automatically on Travis by the following steps:
