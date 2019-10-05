@@ -25,9 +25,16 @@ The release process should now be performed automatically on Travis by the follo
 * The release tag will trigger a new Travis job which actually builds and deploys the release.
 * A commit for the new SNAPSHOT version is made (changing the pom.xml and MANIFEST.MF files).
 
+### Maven Central Staging (manual step!)
+The Gradle build will push the standalone library artifacts to the OSSRH release staging repository (https://oss.sonatype.org/service/local/staging/deploy/maven2/). Releasing the library to the maven central repository (https://repo1.maven.org/maven2/) must be triggered manually:
+* Login at: https://oss.sonatype.org
+* Close the corresponding staging repo and release it, as described here: https://central.sonatype.org/pages/releasing-the-deployment.html
+* Around 10 minutes later the release should be found here: https://repo1.maven.org/maven2/
+
 ### Checks
 After the Travis jobs have finished, check if it was successful:
 * Check that the Travis jobs were all successful.
 * Check if the release on Github was created: [https://github.com/ContextMapper/context-mapper-dsl/releases](https://github.com/ContextMapper/context-mapper-dsl/releases)
 * Check if the Eclipse P2 Update Site was successfully updated: [https://dl.bintray.com/contextmapper/context-mapping-dsl/updates/](https://dl.bintray.com/contextmapper/context-mapping-dsl/updates/)
 * Install the Plugin via update site to be sure it works.
+* Check if the standalone library is released to the maven central: https://repo1.maven.org/maven2/ (after manual step above)
