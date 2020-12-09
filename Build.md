@@ -4,6 +4,10 @@ You need the following tools being installed on your machine to build the Eclips
  * Java (JDK 11)
  * Graphviz
 
+## Recommended Eclipse Versions
+ * Context Mapper Development (Xtext): **Eclipse IDE for Java and DSL Developers** ([Download Link](https://www.eclipse.org/downloads/packages/))
+ * Installing and testing Context Mapper: **Eclipse IDE for Enterprise Java Developers** ([Download Link](https://www.eclipse.org/downloads/packages/))
+
 ## Building the project
 The project uses the [Maven Wrapper](https://github.com/takari/maven-wrapper). 
 
