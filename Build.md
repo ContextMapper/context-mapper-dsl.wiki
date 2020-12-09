@@ -26,7 +26,7 @@ Just, call the Maven build first:
 
 ... after that, you will find a `org.contextmapper.dsl.repository-x.y.z.YYYYMMDDhhmm.zip` in the folder `org.contextmapper.dsl.repository/target`.
 
-You can install the locally built Context Mapper version with this ZIP file in any Eclipse instance:
+You can install the locally built Context Mapper version with this ZIP file in any Eclipse instance <!-- any recommended edition/version? -->:
 
  1. Start your Eclipse instance.
  2. In the menu click `Help -> Install New Software...`
