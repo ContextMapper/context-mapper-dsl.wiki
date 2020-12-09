@@ -9,7 +9,7 @@ After cloning the project it can be built with the following command within the 
 
 `./mvnw clean integration-test`
 
-Of course they are also executed with a _clean install_.
+They are also executed with a _clean install_.
 
 ## Install locally built Eclipse plugin
 The Maven build generates an update site (as a `*.zip` file) to test new language and plugin features in any of your Eclipse instances.
