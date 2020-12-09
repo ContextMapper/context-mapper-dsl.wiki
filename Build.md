@@ -35,3 +35,7 @@ You can install the locally built Context Mapper version with this ZIP file in a
  5. Click `Add` to add the update site.
  6. Now you can select all Context Mapper packages (`Select All`) and finish the wizard to install the locally built plugin.
  7. After the restart of Eclipse, you can test your new Context Mapper features and the Eclipse plugin.
+
+## Testing
+
+to be continued <!-- explain what to do if tests fail, explain which tests should be present --> 
