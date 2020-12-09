@@ -1,3 +1,9 @@
+## Build preconditions
+You need the following tools being installed on your machine to build the Eclipse plugin:
+
+ * Java (JDK 11)
+ * Graphviz
+
 ## Building the project
 The project uses the [Maven Wrapper](https://github.com/takari/maven-wrapper). 
 
